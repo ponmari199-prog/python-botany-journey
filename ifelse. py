@@ -1,0 +1,20 @@
+# Day 3 - If-Else Conditions
+# Ponmari's Plant Analysis Bot
+
+ph_level = 6.5
+temperature = 28
+
+print("Soil pH:", ph_level)
+print("Temperature:", temperature, "°C")
+
+if ph_level < 7:
+    print("Soil is Acidic. Hibiscus nalla valarum!")
+else:
+    print("Soil is Alkaline.")
+
+if temperature > 30:
+    print("Romba soodu. Thanni oothunga!")
+else:
+    print("Temperature sariya iruku.")
+    
+print("Day 3 Status: COMPLETE ✅")
