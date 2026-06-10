@@ -1,0 +1,12 @@
+# Day 2 - List & Indexing
+# Ponmari's Botany Database
+
+my_plants = ["Hibiscus", "Tulsi", "Neem", "Aloe Vera", "Rose"]
+my_dna_bases = ["A", "T", "G", "C"]
+
+print("Ennoda plant collection:", my_plants)
+print("Total plants:", len(my_plants))
+print("First plant:", my_plants[0])
+print("Last plant:", my_plants[-1])
+print("DNA bases:", my_dna_bases)
+print("Day 2 Status: COMPLETE ✅")
