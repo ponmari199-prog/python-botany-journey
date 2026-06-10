@@ -1,0 +1,13 @@
+# Day 1 - My First Python Code
+# Ponmari's Bioinformatics Journey Starts Here!
+
+my_name = "Ponmari"
+my_degree = "B.Sc Botany"
+my_goal = "Bioinformatics Analyst by 2027"
+my_location = "Thoothukudi"
+
+print("Vanakkam! Naan", my_name)
+print("Degree:", my_degree)
+print("Ooru:", my_location)
+print("Dream Job:", my_goal)
+print("GitHub Status: FIRST FILE UPLOADED ✅")
